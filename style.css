@@ -1,0 +1,151 @@
+body{
+    background: #0f172a;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5{
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.text-secondary{
+    color: #94a3b8 !important;
+}
+
+.card{
+    background: #1e293b;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.30);
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+/* TABELA */
+.table{
+    color: white;
+    background-color: #1e293b;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table thead th{
+    background-color: #0f172a;
+    color: #38bdf8;
+    border-color: #334155;
+}
+
+.table tbody tr{
+    background-color: #1e293b;
+}
+
+.table tbody td{
+    background-color: #1e293b;
+    color: white;
+    border-color: #334155;
+}
+
+.table tbody tr:hover{
+    background-color: #273449;
+}
+
+.table tbody tr:hover td{
+    background-color: #273449;
+}
+
+.list-group-item{
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+}
+
+.form-control{
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+}
+
+.form-control:focus{
+    background: #1e293b;
+    color: white;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,0.4);
+}
+
+.form-control::placeholder{
+    color: #94a3b8;
+}
+
+.btn{
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+
+.btn-primary{
+    background: #0ea5e9;
+}
+
+.btn-primary:hover{
+    background: #0284c7;
+}
+
+.btn-success{
+    background: #22c55e;
+}
+
+.btn-success:hover{
+    background: #16a34a;
+}
+
+.btn-warning{
+    background: #f59e0b;
+    color: white;
+}
+
+.btn-warning:hover{
+    background: #d97706;
+    color: white;
+}
+
+.btn-secondary{
+    background: #334155;
+}
+
+.btn-secondary:hover{
+    background: #475569;
+}
+
+.btn-danger{
+    background: #ef4444;
+}
+
+.btn-danger:hover{
+    background: #dc2626;
+}
+
+
+.dashboard-card{
+    transition: 0.3s;
+}
+
+.dashboard-card:hover{
+    transform: translateY(-8px);
+}
+
+canvas{
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+}
